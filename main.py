@@ -1,9 +1,9 @@
 import asyncio
-from Clients.gemini_client import GeminiClient
+from Clients.manager import AsyncLLMManager
 from schemas import ChatMessage
 
 async def main():
-    client = GeminiClient()
+    client = AsyncLLMManager()
     messages = [
         ChatMessage(role="user", content="Hola, ¿cómo estás?")
     ]
